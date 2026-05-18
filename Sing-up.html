@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Sing up page</title>
+  <script src="https://kit.fontawesome.com/a3c49fc0f2.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="Sing-up.css">
+</head>
+<body class="Login-page">
+  
+  <div class="back-btn">
+    <a href="../index.html" >
+      <i class="fa-solid fa-arrow-left-long"></i>
+    </a>
+  </div>
+  
+  <form class="login-container" action="Sing-up-action.html">
+    <div class="login-heading">
+        <h1>Welcome to sing up page</h1>
+        <p>Please enter your details</p>
+    </div>
+    <div class="login-content">
+      <input type="text" placeholder="First Name" required class="input-box">
+      <input type="text" placeholder="Last Name" required class="input-box">
+      <input type="email" placeholder="Email" required class="input-box" pattern="^[^\s@]+@[^\s@]+\.[^\s@]+$">
+      <input type="password" placeholder="Password" required class="input-box">
+      <div class="checkbox-remember">
+        <input type="checkbox" id="checkbox" required>
+        <label for="checkbox" class="checkbox">remember me</label>
+      </div>
+      <button type="submit">Sing up</button>
+      <p>I have an account ? <a href="Login.html">Login</a></p>
+    </div>
+  </form>
+</body>
+</html>

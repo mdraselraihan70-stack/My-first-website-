@@ -1,0 +1,108 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box; 
+    font-family: Sans-Serif;
+  }
+  
+.success-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 90vh;
+    background-color: #f1f5f9; /* আপনার সিগনেচার ব্যাকগ্রাউন্ড */
+    padding: 35px 20px;
+}
+
+/* সাকসেস কার্ড ডিজাইন */
+.success-card {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 40px 30px;
+    max-width: 450px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.02);
+}
+
+/* আইকনের স্টাইল এবং ব্যাকগ্রাউন্ড বৃত্ত */
+.success-icon {
+    width: 70px;
+    height: 70px;
+    background-color: #dcfce7; /* হালকা সবুজ ব্যাকগ্রাউন্ড */
+    color: #22c55e; /* গাঢ় সবুজ টিক */
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 24px auto;
+}
+
+.success-icon svg {
+    width: 35px;
+    height: 35px;
+}
+
+.success-card h1 {
+    font-size: 22px;
+    color: #1e293b;
+    margin-bottom: 10px;
+    line-height: 1.4;
+}
+
+.success-subtitle {
+    font-size: 14px;
+    color: #64748b;
+    line-height: 1.5;
+    margin-bottom: 30px;
+}
+
+/* নির্দেশনাবলী বক্স স্টাইল */
+.instruction-box {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: left; /* লেখাগুলো বাম থেকে শুরু হবে */
+    margin-bottom: 30px;
+}
+
+.instruction-box h3 {
+    font-size: 15px;
+    color: #334155;
+    margin-bottom: 10px;
+}
+
+.instruction-box ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.instruction-box li {
+    font-size: 13px;
+    color: #475569;
+    margin-bottom: 8px;
+    line-height: 1.5;
+}
+
+/* হোম বাটন ডিজাইন */
+.btn-home {
+    display: inline-block;
+    width: 100%;
+    background-color: #ff5e57; /* আপনার ব্র্যান্ড কালার */
+    color: #ffffff;
+    padding: 14px;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+.btn-home:hover {
+    background-color: #e04d47;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 94, 87, 0.2);
+}

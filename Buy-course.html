@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>চেকআউট - কোর্স এনরোলমেন্ট</title>
+    <script src="https://kit.fontawesome.com/a3c49fc0f2.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="Buy-course.css"> </head>
+<body>
+
+    <div class="checkout-container">
+     
+      <div class="back-btn">
+        <a href="../index.html" >
+          <i class="fa-solid fa-arrow-left-long"></i>
+        </a>
+      </div>
+     
+      <div class="course-summary-card">
+        <span class="checkout-badge">আপনি এই কোর্সে এনরোল করছেন</span>
+        <h3>আপনার নির্বাচিত প্রিমিয়াম কোর্স</h3>
+        <div class="course-meta-info">
+          <span>🎯 লাইফটাইম অ্যাক্সেস</span>
+          <span>💬 ২৪/৭ মেন্টর সাপোর্ট</span>
+        </div>
+        <div class="price-section">
+          <span class="price-label">কোর্স ফি:</span>
+          <span class="course-price">৳ ৪,৫০০</span>
+        </div>
+      </div>
+
+      <div class="checkout-form-box">
+        <h2>আপনার তথ্য দিন</h2>
+        <p class="form-subtitle">কোর্সটি অ্যাক্সেস করার জন্য নিচের ফর্মটি সঠিকভাবে পূরণ করুন।</p>
+       
+        <form action="Buy-cource-action.html" class="checkout-form">
+          <div class="form-group">
+            <label for="username">আপনার পূর্ণ নাম</label>
+            <input type="text" id="username" placeholder=" মোঃ রাসেল রায়হান" required>
+          </div>
+
+          <div class="form-group">
+            <label for="useremail">ইমেইল অ্যাড্রেস</label>
+            <input type="email" id="useremail" placeholder=" rasel@example.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="userphone">মোবাইল নম্বর (বিকাশ/নগদ নম্বর)</label>
+            <input type="tel" id="userphone" placeholder="017XXXXXXXX" required>
+          </div>
+
+          <div class="payment-method-section">
+            <label class="section-title">পেমেন্ট মাধ্যম সিলেক্ট করুন</label>
+            <div class="payment-options">
+              <label class="payment-radio">
+                <input type="radio" name="payment" checked>
+                <span>বিকাশ / নগদ / রকেট</span>
+              </label>
+            </div>
+          </div>
+
+          <button type="submit" class="btn-confirm">পেমেন্ট সম্পন্ন করুন &rarr;</button>
+        </form>
+
+        <div class="trust-footer">
+          <p>🔒 আপনার সমস্ত তথ্য আমাদের কাছে সম্পূর্ণ সুরক্ষিত।</p>
+        </div>
+      </div>
+
+    </div>
+
+</body>
+</html>

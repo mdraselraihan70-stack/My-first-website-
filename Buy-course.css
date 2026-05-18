@@ -1,0 +1,213 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box; 
+    font-family: Sans-Serif;
+  }
+  
+body {
+    background-color: #f1f5f9; /* আপনার সিগনেচার লাইট গ্রে-হোয়াইট ব্যাকগ্রাউন্ড */
+}
+
+  .back-btn{
+    margin: 40px 10px;
+  }
+  
+.back-btn a{
+    text-decoration: none;
+    color: black ;
+    background-color: #ffffff;
+    font-size: 22px;
+    padding: 7px 13px;
+    border: 1px solid #e2e8f0;
+    /* box-shadow: 0px 0px 10px grey; */
+    border-radius: 0 10px 10px 10px;
+    cursor: pointer;
+  }
+
+.checkout-container {
+    max-width: 480px;
+    margin: 40px auto;
+    padding: 0 15px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ১. কোর্স সামারি কার্ড স্টাইল */
+.course-summary-card {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02);
+}
+
+.checkout-badge {
+    display: inline-block;
+    background-color: #f1f5f9;
+    color: #64748b;
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.course-summary-card h3 {
+    color: #1e293b;
+    font-size: 20px;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.course-meta-info {
+    margin-bottom: 18px;
+}
+
+.course-meta-info span {
+    font-size: 13px;
+    color: #64748b;
+    margin-right: 15px;
+}
+
+.price-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px dashed #e2e8f0;
+    padding-top: 15px;
+}
+
+.price-label {
+    color: #475569;
+    font-size: 15px;
+}
+
+.course-price {
+    font-size: 22px;
+    color: #ff5e57; /* আপনার ব্র্যান্ড কালার */
+    font-weight: 700;
+}
+
+/* ২. মূল ফর্ম বক্স স্টাইল */
+.checkout-form-box {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 30px 24px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02);
+}
+
+.checkout-form-box h2 {
+    font-size: 22px;
+    color: #1e293b;
+    margin-bottom: 6px;
+}
+
+.form-subtitle {
+    font-size: 13px;
+    color: #64748b;
+    margin-bottom: 25px;
+    line-height: 1.4;
+}
+
+/* ইনপুট ফিল্ড গ্রুপ */
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    color: #334155;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #1e293b;
+    background-color: #f8fafc;
+    box-sizing: border-box;
+    transition: all 0.2s ease;
+}
+
+/* ইনপুটে ক্লিক করার পর ইফেক্ট */
+.form-group input:focus {
+    outline: none;
+    border-color: #ff5e57;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(255, 94, 87, 0.1);
+}
+
+/* পেমেন্ট সেকশন */
+.payment-method-section {
+    margin: 20px 0;
+}
+
+.payment-method-section .section-title {
+    display: block;
+    font-size: 14px;
+    color: #334155;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.payment-options {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 14px;
+}
+
+.payment-radio {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    font-size: 14px;
+    color: #1e293b;
+    font-weight: 500;
+}
+
+.payment-radio input {
+    margin-right: 10px;
+    accent-color: #ff5e57; /* রেডিও বাটনের ভেতরের গোল্লাটি ব্র্যান্ড কালার হবে */
+}
+
+/* কনফার্ম বাটন */
+.btn-confirm {
+    width: 100%;
+    background-color: #ff5e57;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(255, 94, 87, 0.2);
+}
+
+.btn-confirm:hover {
+    background-color: #e04d47;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(255, 94, 87, 0.3);
+}
+
+/* সিকিউরিটি ফুটার */
+.trust-footer {
+    text-align: center;
+    margin-top: 20px;
+    border-top: 1px solid #f1f5f9;
+    padding-top: 15px;
+}
+
+.trust-footer p {
+    font-size: 12px;
+    color: #94a3b8;
+}

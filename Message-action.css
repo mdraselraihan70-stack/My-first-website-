@@ -1,0 +1,40 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body{
+  background-color: #131313;
+  color: white;
+}
+.back-btn{
+  margin: 20px 15px;
+}
+.back-btn a{
+  text-decoration: none;
+  color: white;
+  font-size: 22px;
+  padding: 7px 13px;
+  background-color: #26C5C7;
+  border-radius: 0 10px 10px 10px;
+  cursor: pointer;
+}
+.action-content{
+  height: 300px;
+  margin: 150px 50px;
+  background-color: #222831;
+  text-align: center;
+  padding: 50px 0px;
+  border-radius: 50px;
+}
+.action-content h2{
+  background-color: #26C5C7;
+  padding: 7px 10px;
+  border-radius: 5px;
+  width: 150px;
+  margin: auto;
+}
+.action-content p{
+  padding-top: 25px;
+  color: #D6D6D6;
+}

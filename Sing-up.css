@@ -1,0 +1,98 @@
+*{
+ padding: 0;
+ margin: 0;
+ box-sizing: border-box;
+}
+.back-btn{
+  margin: 20px 15px;
+}
+.back-btn a{
+  text-decoration: none;
+  color: white;
+  font-size: 22px;
+  padding: 7px 13px;
+  background-color: #A3B087;
+  border-radius: 0 10px 10px 10px;
+  cursor: pointer;
+}
+.Login-page{
+  background-color: #313647;
+}
+.login-container{
+  margin: 50px 15px;
+  height: 500px;
+  background-color: #435663;
+  color: white;
+  padding: 0px 0px;
+  border-radius: 5px 5px 10px 10px;
+  box-shadow: 0px 0px 1px #FFF8D4;
+}
+.login-heading{
+  height: 70px;
+  text-align: center;
+  background-color: #A3B087;
+  border-radius: 10px 10px 200px 0px;
+  padding: 10px 0px;
+  border-bottom: 0.5px solid #FFF8D4;
+}
+.login-heading h1{
+  font-size: 25px;
+  margin-bottom: 3px;
+}
+.ligin-heading p{
+  color: #D6D6D6;
+}
+.login-content{
+  display: flex;
+  flex-direction: column;
+  margin: 60px 40px;
+  gap: 20px;
+}
+.login-content input{
+  height: 30px;
+  padding-left: 5px;
+  color: white;
+  /* background-color: #222831; */
+  background: transparent;
+  outline: none;
+  border: 1px solid #FFF8D4;
+  border-radius: 5px;
+}
+.input-box:focus{
+  height: 35px;
+}
+.input-box::placeholder{
+  color: white;
+  padding-left: 3px;
+}
+.checkbox-remember{
+  display: flex;
+  align-items: center;
+}
+.checkbox-remember label{
+  padding-left: 5px;
+  position: relative;
+  bottom: 1px;
+  font-size: 13px;
+}
+.checkbox-remember input{
+  height: 14px;
+  width: 14px;
+  cursor: pointer;
+}
+.login-content button{
+  font-size: 17px;
+  color: white;
+  background-color: #A3B087;
+  padding: 7px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.login-content p{
+  margin: 20px 30px;
+}
+.login-content p a{
+  color: #FFF8D4;
+  text-decoration: none;
+}
